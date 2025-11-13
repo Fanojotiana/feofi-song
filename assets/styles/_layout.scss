@@ -1,0 +1,18 @@
+header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 20px;
+
+  nav a {
+    margin-right: 15px;
+    color: white;
+    font-weight: bold;
+  }
+}
+
+footer {
+  background-color: var(--secondary-color);
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
